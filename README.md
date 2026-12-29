@@ -1,10 +1,22 @@
-[![人体机能学 · 分类练习 · 错题复盘 · 模拟考试](showcase/cover.jpg)](https://delermanboy.github.io/human-physiology-quiz/)
+<a href="https://delermanboy.github.io/human-physiology-quiz/"><img width="100%" src="reel/cover.jpg" alt="人体机能学"></a>
 
-# 人体机能学
+<p align="center"><a href="https://delermanboy.github.io/human-physiology-quiz/"><img width="32.8%" src="reel/open.svg" alt="进入题库"></a><a href="https://delermanboy.github.io/human-physiology-quiz/reel/#demo"><img width="32.8%" src="reel/play.svg" alt="调节节律"></a><a href="https://delermanboy.github.io/human-physiology-quiz/reel/#film"><img width="32.8%" src="reel/watch.svg" alt="短片 00:13"></a></p>
 
 按人体系统复习机能学，既可以逐章练习，也可以用模拟考试检查掌握情况。
 
-**[↗ 在线体验](https://delermanboy.github.io/human-physiology-quiz/)**　 ·　 [界面预览](#界面预览)　 ·　 [本地运行](#本地运行)
+## 听见节律
+
+拖动频率滑块，观察同一时间里脉冲的疏密变化。 [打开交互演示 ↗](https://delermanboy.github.io/human-physiology-quiz/reel/#demo)
+
+<a href="https://delermanboy.github.io/human-physiology-quiz/reel/#demo"><img width="100%" src="reel/interaction.gif" alt="听见节律"></a>
+
+<sub>波形为节律示意，不用于诊断。</sub>
+
+## 给难题做标记
+
+从循环系统开始，给不确定的题做标记，留到整章结束后再看。 [观看 13 秒实录 ↗](https://delermanboy.github.io/human-physiology-quiz/reel/#film)
+
+<a href="https://delermanboy.github.io/human-physiology-quiz/reel/#film"><img width="100%" src="reel/live.gif" alt="按系统分类 · 进入循环系统，标记疑问 · 继续本章练习"></a>
 
 ## 1,020 道题，怎么分组练？
 
@@ -14,13 +26,14 @@
 
 [查看题库和题型](questions.json)
 
-## 界面预览
+<details>
+<summary>展开原始界面截图</summary>
 
 | 分系统练习 | 题库总览 |
 | :---: | :---: |
 | [![分系统练习](showcase/detail.jpg)](showcase/detail.jpg) | [![题库总览](showcase/home.jpg)](showcase/home.jpg) |
 
-<sub>封面为主题插画，仅作视觉展示。上方两图为项目界面截图。</sub>
+</details>
 
 ## 本地运行
 
